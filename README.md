@@ -4,7 +4,7 @@ Two Tableau dashboards built on anonymized retail invoice data from 2023 to 2025
 
 **Interactive dashboard:** [https://public.tableau.com:9443/views/RetailDemandPlanningDiscountsSeasonalityand2026Scenarios/OwnerSummary?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link]
 
-![Owner summary dashboard](dashboards/Owner Summary.png)
+![Owner summary dashboard](dashboards/owner_summary.png)
 
 ## Objectives
 
